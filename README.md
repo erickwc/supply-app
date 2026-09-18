@@ -1,16 +1,192 @@
-# React + Vite
+# Supply App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sistema de gestión de inventario y ventas desarrollado para centralizar la administración de productos, clientes, proveedores, categorías, usuarios y operaciones de venta desde una interfaz web.
 
-Currently, two official plugins are available:
+El proyecto fue diseñado con un enfoque en la organización de procesos administrativos y en una experiencia de usuario clara, permitiendo consultar, registrar, editar y gestionar la información desde diferentes módulos.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Preview
 
-## React Compiler
+![Supply App Preview](./docs/preview.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Características principales
 
-## Expanding the ESLint configuration
+### Dashboard
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Panel principal para visualizar información general del sistema y acceder rápidamente a los diferentes módulos de gestión.
+
+![Dashboard](./docs/dashboard.png)
+
+### Gestión de productos
+
+Módulo para administrar los productos registrados dentro del sistema, permitiendo organizar y consultar la información necesaria para el control del inventario.
+
+Incluye funcionalidades para:
+
+- Consultar productos.
+- Registrar nuevos productos.
+- Editar información existente.
+- Gestionar el estado de los registros.
+- Buscar y filtrar información.
+
+![Productos](./docs/productos.png)
+
+### Clientes
+
+Administración de clientes mediante una interfaz de tabla con herramientas de búsqueda y filtrado.
+
+Permite:
+
+- Registrar clientes.
+- Editar su información.
+- Buscar por nombre, teléfono o correo electrónico.
+- Filtrar clientes por estado.
+- Desactivar y reactivar registros.
+
+![Clientes](./docs/clientes.png)
+
+### Proveedores
+
+Módulo destinado a gestionar los proveedores asociados al inventario y mantener organizada su información dentro del sistema.
+
+![Proveedores](./docs/proveedores.png)
+
+### Categorías
+
+Gestión de categorías para mantener los productos organizados y facilitar la administración del inventario.
+
+![Categorías](./docs/categorias.png)
+
+### Caja
+
+Interfaz enfocada en el registro de operaciones de venta y selección de los productos involucrados en cada transacción.
+
+![Caja](./docs/caja.png)
+
+### Ventas
+
+Sección destinada a consultar y gestionar las ventas registradas dentro del sistema.
+
+![Ventas](./docs/ventas.png)
+
+### Usuarios
+
+Módulo para la administración de los usuarios que utilizan el sistema.
+
+![Usuarios](./docs/usuarios.png)
+
+## UI/UX
+
+La interfaz fue desarrollada buscando mantener una experiencia consistente entre todos los módulos.
+
+El sistema utiliza componentes reutilizables para tablas, formularios, modales, filtros, navegación y acciones, manteniendo un mismo lenguaje visual a lo largo de la aplicación.
+
+Entre los elementos de UX implementados se encuentran:
+
+- Navegación lateral.
+- Tablas con scroll.
+- Búsqueda dinámica.
+- Filtros por diferentes campos.
+- Estados visuales para registros activos e inactivos.
+- Modales para creación y edición.
+- Modales de confirmación para acciones importantes.
+- Tema claro y oscuro.
+- Diseño responsive.
+
+## Tecnologías
+
+### Frontend
+
+- React
+- Vite
+- JavaScript
+- React Router
+- Tailwind CSS
+- Lucide React
+
+### Arquitectura
+
+La aplicación está organizada mediante componentes reutilizables y páginas independientes para cada módulo.
+
+```text
+src/
+├── components/
+│   ├── customers/
+│   ├── Navbar
+│   ├── RouteSection
+│   ├── NameSection
+│   ├── inputs
+│   └── modals
+│
+├── pages/
+│   ├── Auth/
+│   ├── Dashboard/
+│   ├── Productos/
+│   ├── Usuarios/
+│   ├── Caja/
+│   ├── Categorias/
+│   ├── Proveedores/
+│   ├── Clientes/
+│   └── Ventas/
+│
+└── App.jsx
+```
+
+## Módulos
+
+| Módulo | Función |
+|---|---|
+| Dashboard | Vista general del sistema |
+| Productos | Gestión del inventario |
+| Categorías | Organización de productos |
+| Clientes | Administración de clientes |
+| Proveedores | Administración de proveedores |
+| Caja | Registro de operaciones de venta |
+| Ventas | Consulta y gestión de ventas |
+| Usuarios | Administración de usuarios |
+| Autenticación | Control de acceso a las rutas del sistema |
+
+## Ejecución local
+
+Clona el repositorio:
+
+```bash
+git clone https://github.com/erickwc/supply-app.git
+```
+
+Entra al proyecto:
+
+```bash
+cd supply-app
+```
+
+Instala las dependencias:
+
+```bash
+npm install
+```
+
+Ejecuta el entorno de desarrollo:
+
+```bash
+npm run dev
+```
+
+La aplicación estará disponible en la dirección indicada por Vite, normalmente:
+
+```text
+http://localhost:5173
+```
+
+## Objetivo del proyecto
+
+Supply App fue desarrollado como una solución para aplicar conceptos de desarrollo frontend, organización de módulos administrativos y diseño de interfaces orientadas a sistemas de gestión.
+
+El proyecto combina lógica CRUD, navegación mediante rutas, componentes reutilizables, filtrado de información y diseño UI/UX dentro de una misma aplicación.
+
+## Autor
+
+**Erick Cáceres**
+
+Full Stack .NET Developer & UI/UX Designer
+
+- GitHub: `@erickwc`
