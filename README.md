@@ -66,6 +66,8 @@ Sección destinada a consultar y gestionar las ventas registradas dentro del sis
 
 <img width="1920" height="1080" alt="Captura de pantalla (109)" src="https://github.com/user-attachments/assets/16e92776-4dfa-4540-b8d3-201a9aa5c371" />
 <img width="1919" height="1079" alt="Captura de pantalla 2025-11-28 194140" src="https://github.com/user-attachments/assets/2ba44b23-337a-4ccd-9805-4957d5d09162" />
+<img width="1919" height="964" alt="Captura de pantalla 2025-11-26 222548" src="https://github.com/user-attachments/assets/43fd6760-6fc7-40a4-8d7c-a347f9fa114c" />
+<img width="1914" height="968" alt="Captura de pantalla 2025-11-26 222530" src="https://github.com/user-attachments/assets/959da473-089a-4b7d-88eb-f38b9859c538" />
 
 
 
